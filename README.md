@@ -53,5 +53,23 @@ Le workflow GitHub Actions compile l’APK, lance les tests puis intègre les ca
 ## Captures d’écran
 
 <!-- SCREENSHOTS:START -->
-Captures en attente de l’exécution réussie du test Android. Aucune image simulée n’est présentée comme une capture réelle.
+### Liste initiale des comptes
+
+<img src="docs/screenshots/01-liste.png" width="320" alt="Liste initiale des comptes" />
+
+### Ajout d’un compte épargne
+
+<img src="docs/screenshots/02-ajout.png" width="320" alt="Ajout d’un compte épargne" />
+
+### Liste actualisée après création
+
+<img src="docs/screenshots/03-apres-ajout.png" width="320" alt="Liste actualisée après création" />
+
+### Confirmation de suppression
+
+<img src="docs/screenshots/04-confirmation.png" width="320" alt="Confirmation de suppression" />
+
+### Liste actualisée après suppression
+
+<img src="docs/screenshots/05-apres-suppression.png" width="320" alt="Liste actualisée après suppression" />
 <!-- SCREENSHOTS:END -->
