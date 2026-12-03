@@ -1,5 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-
-    <style name="Theme.SOAPCompteApp" parent="android:Theme.Material.Light.NoActionBar" />
-</resources>
+<resources><style name="Theme.SOAPCompteApp" parent="Theme.MaterialComponents.Light.NoActionBar"><item name="colorPrimary">#14675F</item><item name="colorPrimaryVariant">#104D48</item><item name="colorSecondary">#14675F</item><item name="android:fontFamily">sans</item><item name="android:windowLightStatusBar">true</item><item name="android:statusBarColor">#F3F7F6</item></style></resources>
